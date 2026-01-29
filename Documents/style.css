@@ -1,0 +1,57 @@
+h1{
+    color:green;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 5px;
+    font-family: "Playfair Display", serif;
+}
+h4{
+    color: black;
+    font-family: "Poppins", sans-serif;
+    text-align: left;
+}
+
+.mojekarta {
+    box-sizing: border-box;
+    width: 350px;
+    height: 450px;
+    background-color: white;
+    border: 2px solid black;
+    overflow: hidden;
+    box-shadow: none;
+    border-radius: 25px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.mojekarta img{
+    height: 40%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.obsah{
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    padding-top: 5px;
+}
+
+.tlacitko {
+    display: inline-block;      
+    padding: 12px 28px;
+    background-color: #2f5d8a;     
+    color: white;
+    text-decoration: none;       
+    border-radius: 999px; 
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+    align-self: flex-start; 
+    margin-top: auto;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f2f4f8;
+}
